@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="Lesson_1/Lesson_1.csproj" />
+  <Project Path="Lesson_storage_procedure/Lesson_storage_procedure.csproj" />
   <Project Path="PV_524/PV_524.csproj" />
 </Solution>
